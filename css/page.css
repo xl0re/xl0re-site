@@ -117,13 +117,6 @@
   font-family:var(--f-mono);font-size:.66rem;letter-spacing:.22em;color:var(--mut2);
 }
 .ph:focus-visible{outline:1px solid rgba(255,255,255,.35);outline-offset:-1px}
-.ph-badge{
-  position:absolute;top:.7rem;right:.8rem;
-  font-family:var(--f-mono);font-size:.6rem;letter-spacing:.18em;
-  color:var(--mut);border:1px solid var(--line2);border-radius:3px;
-  padding:.26rem .6rem;
-  background:rgba(9,9,11,.55);backdrop-filter:blur(4px);
-}
 .ph-hint{
   font-family:var(--f-mono);font-size:.62rem;letter-spacing:.14em;
   color:var(--mut2);opacity:0;transition:opacity .3s ease;

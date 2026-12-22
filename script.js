@@ -65,8 +65,12 @@
     var v = slot.querySelector("video");
     var mask = slot.querySelector(".ph");
     if (!v || !mask) return;
-    v.addEventListener("loadeddata", function () { mask.classList.add("hide"); mask.removeAttribute("tabindex"); });
-    v.addEventListener("error", function () { mask.classList.remove("hide"); }, true);
+    function hide() { mask.classList.add("hide"); mask.removeAttribute("tabindex"); }
+    function show() { mask.classList.remove("hide"); mask.setAttribute("tabindex", "0"); }
+    if (v.readyState >= 2) hide();
+    v.addEventListener("loadeddata", hide);
+    v.addEventListener("playing", hide);
+    v.addEventListener("error", show, true);
   });
 
   /* toast + offline placeholders */
