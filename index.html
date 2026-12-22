@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xl0re — видеомонтажёр</title>
+<meta name="description" content="xl0re — монтаж, цветокоррекция и звук. Рилсы, клипы, реклама.">
+<meta property="og:title" content="xl0re — видеомонтажёр">
+<meta property="og:description" content="Монтаж, цвет и звук в одном ритме.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#09090b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="playhead" aria-hidden="true"><i></i></div>
+
+<header class="topbar" id="topbar">
+  <a class="logo" href="#top">xl0re<span class="logo-dot">.</span></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#works" data-i18n="nav.works">Работы</a>
+    <a href="#services" data-i18n="nav.services">Услуги</a>
+
+    <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+    <a href="#contact" data-i18n="nav.contact">Контакт</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Язык">
+    <button type="button" data-lang="ru" class="on">RU</button>
+    <button type="button" data-lang="uk">UK</button>
+    <button type="button" data-lang="pl">PL</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="sec hero" id="hero">
+  <p class="kicker" data-r>VIDEO EDITOR · COLORIST · DAVINCI RESOLVE</p>
+  <h1 class="hero-t">
+    <span class="line" data-r style="--d:80ms" data-i18n="hero.t1">Монтаж, цвет, звук —</span>
+    <span class="line" data-r style="--d:200ms"><em data-i18n="hero.t2">в одном ритме.</em></span>
+  </h1>
+  <p class="hero-sub" data-r style="--d:320ms" data-i18n="hero.sub">Рилсы, клипы и реклама. Беру исходники — отдаю готовый ролик под все площадки.</p>
+  <div class="hero-cta" data-r style="--d:440ms">
+    <a class="btn btn-a" href="#works" data-i18n="hero.cta">Смотреть работы</a>
+    <a class="btn btn-b" href="#contact" data-i18n="hero.cta2">Написать</a>
+  </div>
+  <div class="hero-spec" data-r style="--d:560ms">
+    <div class="hs"><span class="hs-k">BOOKING</span><span class="hs-v">OPEN</span></div>
+    <div class="hs"><span class="hs-k">DELIVERY</span><span class="hs-v">4K / 9:16 / 16:9</span></div>
+    <div class="hs"><span class="hs-k">PIPELINE</span><span class="hs-v">DAVINCI RESOLVE</span></div>
+    <div class="hs"><span class="hs-k">TIMEZONE</span><span class="hs-v">CET / REMOTE</span></div>
+  </div>
+</section>
+
+<section class="sec works" id="works">
+  <div class="works-meta" data-r>
+    <span class="hm">REEL 02:40</span>
+    <span class="hm">PIPELINE DR · REC.709</span>
+    <span class="hm">REMOTE / WORLDWIDE</span>
+    <span class="hm">25 FPS · <span id="tc">00:00:00:00</span></span>
+  </div>
+  <p class="label" data-r>SHOWREEL</p>
+  <h2 class="sec-t" data-r data-i18n="works.title">Избранные работы</h2>
+  <div class="slots">
+    <figure class="slot" data-r>
+      <div class="screen">
+        <video autoplay muted loop playsinline preload="metadata">
+          <source src="videos/showreel-01.mp4" type="video/mp4">
+        </video>
+        <div class="ph" tabindex="0">
+          <span class="ph-idx">01</span>
+          <span class="ph-badge">CUT IN PROGRESS</span>
+          <span class="ph-play" aria-hidden="true"><i></i></span>
+          <span class="ph-hint" data-i18n="works.hint">Мастер и постер — скоро</span>
+          <div class="ph-bar"><span>4K · 16:9</span><span>00:42</span><span>DR GRADE</span></div>
+        </div>
+      </div>
+      <figcaption><span class="chip">01 · REELS</span><span data-i18n="works.cap1">Рилс для бренда одежды</span></figcaption>
+    </figure>
+    <figure class="slot" data-r>
+      <div class="screen">
+        <video autoplay muted loop playsinline preload="metadata">
+          <source src="videos/showreel-02.mp4" type="video/mp4">
+        </video>
+        <div class="ph" tabindex="0">
+          <span class="ph-idx">02</span>
+          <span class="ph-badge">REEL SLOT</span>
+          <span class="ph-play" aria-hidden="true"><i></i></span>
+          <span class="ph-hint" data-i18n="works.hint">Мастер и постер — скоро</span>
+          <div class="ph-bar"><span>4K · 16:9</span><span>01:05</span><span>LOG → 709</span></div>
+        </div>
+      </div>
+      <figcaption><span class="chip">02 · CLIP</span><span data-i18n="works.cap2">Клип независимого артиста</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="sec services" id="services">
+  <p class="label" data-r>SERVICES</p>
+  <h2 class="sec-t" data-r data-i18n="srv.title">Что я делаю</h2>
+  <div class="cards">
+    <article class="card" data-r>
+      <span class="card-n">01</span>
+      <h3 data-i18n="srv.1.t">Reels и Shorts</h3>
+      <p data-i18n="srv.1.d">Вертикальное видео для соцсетей: динамика, субтитры, акценты на ключевых кадрах.</p>
+      <div class="card-tags"><span>PACING</span><span>9:16 DELIVERY</span></div>
+      <p class="card-d">Master: H.264 · 9:16 · SRT</p>
+    </article>
+    <article class="card" data-r>
+      <span class="card-n">02</span>
+      <h3 data-i18n="srv.2.t">Клипы и имиджевые ролики</h3>
+      <p data-i18n="srv.2.d">Монтаж под музыку и под смысл: ритм, образ, история артиста или бренда.</p>
+      <div class="card-tags"><span>SOUND DESIGN</span><span>MUSIC SYNC</span></div>
+      <p class="card-d">Master: ProRes / H.264 · Stems</p>
+    </article>
+    <article class="card" data-r>
+      <span class="card-n">03</span>
+      <h3 data-i18n="srv.3.t">Реклама</h3>
+      <p data-i18n="srv.3.d">Продуктовые ролики и интеграции: коротко, по делу, с чистой картинкой и звуком.</p>
+      <div class="card-tags"><span>CLEAN IMAGE</span><span>DELIVERY SPECS</span></div>
+      <p class="card-d">Master: H.264 · 16:9 / 9:16 / 1:1</p>
+    </article>
+    <article class="card" data-r>
+      <span class="card-n">04</span>
+      <h3 data-i18n="srv.4.t">Цветокоррекция</h3>
+      <p data-i18n="srv.4.d">Сведу все сцены к одной картинке: кожа, баланс, настроение. Без лишней цветности.</p>
+      <div class="card-tags"><span>COLOR MATCH</span><span>SKIN TONES</span></div>
+      <p class="card-d">Delivery: Rec.709 · LUT + DR notes</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec nums" id="nums" aria-label="Цифры">
+  <div class="num-row">
+    <div class="num" data-r><b>120+</b><span data-i18n="num.l1">проектов сдано</span></div>
+    <div class="num" data-r><b>48</b><span data-i18n="num.l2">часов до первого черновика</span></div>
+    <div class="num" data-r><b>2</b><span data-i18n="num.l3">бесплатных круга правок</span></div>
+    <div class="num" data-r><b>3</b><span data-i18n="num.l4">дня в среднем на проект</span></div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <p class="label" data-r>FAQ</p>
+  <h2 class="sec-t" data-r data-i18n="faq.title">Частые вопросы</h2>
+  <details class="q" data-r>
+    <summary data-i18n="faq.1.q">Сколько стоит работа?</summary>
+    <p data-i18n="faq.1.a">Зависит от объёма и сроков. Напиши в Telegram — посчитаю под твою задачу.</p>
+  </details>
+  <details class="q" data-r>
+    <summary data-i18n="faq.2.q">Как прислать исходники?</summary>
+    <p data-i18n="faq.2.a">Облако, диск или ссылка — как удобнее. Большие архивы лучше грузить через облако.</p>
+  </details>
+  <details class="q" data-r>
+    <summary data-i18n="faq.3.q">Отдаёшь ли исходный проект?</summary>
+    <p data-i18n="faq.3.a">Обычно нет — отдаю готовый мастер. Если нужен проект, обсудим отдельно.</p>
+  </details>
+</section>
+<section class="sec contact" id="contact">
+  <p class="label" data-r>CONTACT</p>
+  <h2 class="sec-t ct-t" data-r data-i18n="ct.title">Напиши мне</h2>
+  <p class="ct-sub" data-r data-i18n="ct.sub">Telegram — быстрее всего. Почта — для брифов и ТЗ.</p>
+  <div class="ct-links">
+    <div class="ct-link" data-r>
+      <a class="ct-l" href="https://t.me/xl0re" target="_blank" rel="noopener">
+        <span class="ct-k">Telegram</span><span class="ct-v">@xl0re</span>
+      </a>
+      <button class="ct-copy" type="button" data-copy="@xl0re" data-i18n="ct.copy">копировать</button>
+    </div>
+    <div class="ct-link" data-r>
+      <a class="ct-l" href="mailto:xloretech@gmail.com">
+        <span class="ct-k">Email</span><span class="ct-v">xloretech@gmail.com</span>
+      </a>
+      <button class="ct-copy" type="button" data-copy="xloretech@gmail.com" data-i18n="ct.copy">копировать</button>
+    </div>
+    <div class="ct-link" data-r>
+      <a class="ct-l" href="https://www.instagram.com/xlore_davinci" target="_blank" rel="noopener">
+        <span class="ct-k">Instagram</span><span class="ct-v">@xlore_davinci</span>
+      </a>
+      <button class="ct-copy" type="button" data-copy="@xlore_davinci" data-i18n="ct.copy">копировать</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <p class="ct-note" data-r data-i18n="ct.note">Отвечаю обычно в течение дня.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span data-i18n="foot.note">© 2026 xl0re — монтаж и цветокоррекция</span>
+  <a href="#top" data-i18n="foot.top">Наверх ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
